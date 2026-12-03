@@ -3,12 +3,14 @@
 ## Important status
 This kit is an executable acquisition workflow, not a claim that source datasets have already been downloaded. The current execution container has no outbound DNS/network access, so binary downloads cannot be performed in this session. No source data are fabricated or marked acquired. Run this kit on an internet-enabled workstation or cloud notebook.
 
-## AOI warning
-The official 2008 and expanded 2025 HMR polygons have not yet been certified. The script uses a deliberately broad **provisional search bounding box** around metropolitan Hyderabad (76.8, 16.3, 78.8, 18.3; WGS84) only to identify candidate satellite scenes. This is not an HMR boundary and must not be used for final clipping, area calculations, grids or inference. Replace it with the certified boundary GeoJSON when Phase 0.1 is complete.
+## AOI gate
+The acquisition script requires an AOI GeoJSON under raw/boundaries/ that is marked CERTIFIED in metadata/boundary_certification.json, with every mandatory boundary check set to true. It uses the exact polygon geometry for STAC intersection; it does not fall back to a bounding box. The current manifest records both boundary versions as blocked, so satellite catalogue acquisition is intentionally gated until certification is complete.
 
 ## What is automated
-- Searches public Microsoft Planetary Computer STAC for Landsat Collection 2 Level-2 and Sentinel-2 L2A items intersecting the provisional AOI and date ranges.
-- Saves item metadata manifests and can optionally download selected assets.
+- Searches public Microsoft Planetary Computer STAC for Landsat Collection 2 Level-2 and Sentinel-2 L2A items intersecting the certified AOI and date range.
+- Saves item metadata, asset references, selected boundary version, seasonal window, and cloud-screen criteria.
+- Filters by acquisition month and cloud cover (default: November–February and at most 30%).
+- Downloads only explicitly selected COG assets, automatically including Landsat QA_PIXEL/QA_RADSAT or Sentinel-2 SCL. Downloads use resumable HTTP Range requests, a temporary .part file, retries, and backoff.
 - Downloads an OSM road extract through the Overpass API for the provisional AOI (rate limits apply).
 - Audits all downloaded files with SHA-256 checksums, size, extension and file inventory.
 
@@ -34,12 +36,12 @@ pip install -r requirements.txt
 
 Search satellite catalogue and write metadata only:
 ```bash
-python scripts/acquire_public.py --collections landsat-c2-l2 sentinel-2-l2a --start 2000-01-01 --end 2026-12-03 --max-items 300
+python phase0_2_1/scripts/acquire_public.py --aoi raw/boundaries/HMDA_2008_CERTIFIED.geojson --collections landsat-c2-l2 sentinel-2-l2a --start 2000-01-01 --end 2026-12-03 --max-items 300 --cloud-max 30 --months 11 12 1 2
 ```
 
 Download only selected preview/analysis assets (large; inspect manifest first):
 ```bash
-python scripts/acquire_public.py --collections landsat-c2-l2 sentinel-2-l2a --start 2000-01-01 --end 2026-12-03 --max-items 300 --download-assets visual
+python phase0_2_1/scripts/acquire_public.py --aoi raw/boundaries/HMDA_2008_CERTIFIED.geojson --collections landsat-c2-l2 --start 2000-01-01 --end 2026-12-03 --months 11 12 1 2 --cloud-max 30 --download-assets red nir08 swir16
 ```
 
 Acquire current OSM road network from Overpass:
@@ -52,9 +54,11 @@ Create file inventory and checksums:
 python scripts/audit_files.py
 ```
 
-Use a certified HMR boundary when available:
+Metadata outputs are metadata/stac_items.jsonl and metadata/stac_search_summary.json. Selected raster assets are stored under raw/landsat/ or raw/sentinel2/; retryable partial downloads remain as .part files until resumed successfully. A search cannot run until the certificate manifest and geometry pass the gate.
+
+Use the selected boundary version explicitly when available:
 ```bash
-python scripts/acquire_public.py --aoi path/to/HMR_2008_certified.geojson --collections landsat-c2-l2 --start 2000-01-01 --end 2026-12-03
+python phase0_2_1/scripts/acquire_public.py --aoi raw/boundaries/HMR_2025_CERTIFIED.geojson --collections landsat-c2-l2 --start 2000-01-01 --end 2026-12-03
 ```
 
 ## Data integrity and interpretation

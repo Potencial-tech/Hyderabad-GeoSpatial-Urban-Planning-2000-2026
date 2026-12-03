@@ -1,0 +1,11 @@
+﻿dataset_folder,status,file_count,files,notes
+raw/boundaries,NOT_ACQUIRED,0,,no source files present
+raw/landsat,NOT_ACQUIRED,0,,no source files present
+raw/sentinel2,NOT_ACQUIRED,0,,no source files present
+raw/census2001,WARNING,2,raw/census2001/DH_28_2001_HYD.pdf|raw/census2001/DH_28_2001_RAN.pdf,PDF signature and end marker checked; page content not rendered; partial coverage: Hyderabad and Rangareddy only; region-wide geography and crosswalk remain incomplete
+raw/census2011,WARNING,4,raw/census2011/DDW_PCA2805_2011_MDDS with UI.xlsx|raw/census2011/DDW_PCA2806_2011_MDDS with UI.xlsx|raw/census2011/DH_2011_2805_PART_B_DCHB_HYDERABAD.pdf|raw/census2011/DH_2011_2806_PART_B_DCHB_RANGAREDDY.pdf,ZIP integrity and workbook/worksheet XML checked; PDF signature and end marker checked; page content not rendered; partial coverage: Hyderabad and Rangareddy only; region-wide geography and crosswalk remain incomplete
+raw/tgrac_lulc,NOT_ACQUIRED,0,,no source files present
+raw/ghsl,NOT_ACQUIRED,0,,no source files present
+raw/climate,NOT_ACQUIRED,0,,no source files present
+raw/osm,NOT_ACQUIRED,0,,no source files present
+raw/agency,NOT_ACQUIRED,0,,no source files present
