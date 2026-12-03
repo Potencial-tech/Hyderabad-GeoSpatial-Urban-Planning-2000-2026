@@ -1,1 +1,7 @@
-﻿relative_path
+﻿audit_notes,audit_status,extension,pdf_version,relative_path,sha256,sheet_names,size_bytes
+PDF signature and end marker checked; page content not rendered,PASSED,.pdf,%PDF-1.7,raw/census2001/DH_28_2001_HYD.pdf,c6a9d6b1984d6dc05d8f4afd0080687477fc7b19985bea0b9ad8c2ff9d644f26,,1692945
+PDF signature and end marker checked; page content not rendered,PASSED,.pdf,%PDF-1.7,raw/census2001/DH_28_2001_RAN.pdf,275524260c06649323a5f623ccadcf663768a49d47d328bdead15a103d39abad,,3685278
+ZIP integrity and workbook/worksheet XML checked,PASSED,.xlsx,,raw/census2011/DDW_PCA2805_2011_MDDS with UI.xlsx,f99582b918db23919a2a21f79594cbdee490e146fc30a30f66ff15cd2e6e4147,EB-2805,113565
+ZIP integrity and workbook/worksheet XML checked,PASSED,.xlsx,,raw/census2011/DDW_PCA2806_2011_MDDS with UI.xlsx,bf2e53b350d335da86cdd34e1add3c69646bc69f26aedf752ae897e62746c1f1,EB-2806,597621
+PDF signature and end marker checked; page content not rendered,PASSED,.pdf,%PDF-1.6,raw/census2011/DH_2011_2805_PART_B_DCHB_HYDERABAD.pdf,7527c3ea9261d737fc5dc479b6073956848bd5b4245b4aa2979a6f9da0cc3912,,1670028
+PDF signature and end marker checked; page content not rendered,PASSED,.pdf,%PDF-1.6,raw/census2011/DH_2011_2806_PART_B_DCHB_RANGAREDDY.pdf,55f38044229555581b1a8f7068f3218e841d1b3e6b9ba74db2735cbbbd18a598,,3793136

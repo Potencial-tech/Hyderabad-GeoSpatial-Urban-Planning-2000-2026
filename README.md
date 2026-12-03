@@ -55,6 +55,10 @@ python scripts/build_landsat_catalog.py --aoi raw/boundaries/HMDA_2008_CERTIFIED
 ```
 The catalogue step discovers and records scenes; it does not download all large raster assets automatically. Inspect scene IDs, season, cloud cover, sensor and asset keys before downloading. Use a scene-composite strategy to control storage and comparability.
 
+The boundary gate is tracked in metadata/boundary_certification.json. Spatial analysis and satellite catalog searches require both certified boundary versions, the named GeoJSON files, and every mandatory schedule, geometry, exclusion, and area check marked complete. Candidate layers and a convenient file name do not certify a boundary.
+
+The full project audit records file-level results in metadata/file_inventory_sha256.csv, expected raw-folder statuses in metadata/raw_data_audit.csv, and counts in metadata/qa_summary.json. Empty source folders are reported as NOT_ACQUIRED; placeholders are not counted as data.
+
 ## QA and analysis commands
 ```bash
 python scripts/audit_project.py --quick
@@ -81,4 +85,4 @@ The analysis script intentionally does not create indices or claim results until
 Large source files, credentials and derived raster/vector datasets are not committed. Git tracks scripts, protocols, schemas and non-sensitive metadata. Preserve source licences and attribution. Never put CDS credentials, access tokens or personal data in the repository. Use Git LFS or controlled external storage only where the data licence permits and the project explicitly needs versioned large data.
 
 ## Current completion caveat
-The package consolidates previously created phase workflows and supplies a local run environment. It does not contain acquired satellite scenes, Census files, TGRAC geodata or certified metropolitan boundary polygons. Successful execution depends on placing those source files locally and passing QA. The screenshot supplied shows the seven downloaded ZIP packages and the Phase 0 research audit workbook in the Windows folder; it does not show extracted dataset contents.
+The package consolidates previously created phase workflows and supplies a local run environment. This working copy has six official Census files for Hyderabad and Rangareddy in the ignored raw/ folders; that is partial coverage and is not committed to Git. Satellite scenes, TGRAC LULC geodata and certified metropolitan boundary polygons are not present. Successful analysis depends on acquiring the required sources locally and passing QA. The screenshot supplied shows the seven downloaded ZIP packages and the Phase 0 research audit workbook in the Windows folder; it does not show extracted dataset contents.

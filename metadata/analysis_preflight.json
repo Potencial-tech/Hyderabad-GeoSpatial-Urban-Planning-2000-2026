@@ -1,14 +1,28 @@
 {
   "landsat_files": 0,
-  "census2001_files": 1,
-  "census2011_files": 1,
-  "tgrac_lulc_files": 1,
-  "ghsl_files": 1,
-  "sentinel2_files": 1,
-  "climate_files": 1,
-  "osm_files": 1,
-  "agency_files": 1,
+  "census2001_files": 2,
+  "census2011_files": 4,
+  "tgrac_lulc_files": 0,
+  "ghsl_files": 0,
+  "sentinel2_files": 0,
+  "climate_files": 0,
+  "osm_files": 0,
+  "agency_files": 0,
+  "boundary_versions": {
+    "HMDA_2008": {
+      "status": "BLOCKED",
+      "file_present": false,
+      "checks_passed": false,
+      "geojson": "raw/boundaries/HMDA_2008_CERTIFIED.geojson"
+    },
+    "HMR_2025": {
+      "status": "BLOCKED",
+      "file_present": false,
+      "checks_passed": false,
+      "geojson": "raw/boundaries/HMR_2025_CERTIFIED.geojson"
+    }
+  },
   "certified_boundary_geojsons": 0,
-  "boundary_gate": "BLOCKED: no certified boundary GeoJSON found",
+  "boundary_gate": "BLOCKED: certification, checks, or boundary files are incomplete",
   "data_gate": "READY_FOR_INPUT_QA"
 }

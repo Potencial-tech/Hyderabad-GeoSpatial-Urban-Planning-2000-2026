@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "BLOCKED",
+  "boundary_versions": {
+    "HMDA_2008": {
+      "status": "BLOCKED",
+      "geojson": "raw/boundaries/HMDA_2008_CERTIFIED.geojson",
+      "legal_order": "G.O.Ms.No.570 MA&UD, 2008-08-25",
+      "checks": {
+        "official_schedule_complete": false,
+        "administrative_units_reconciled": false,
+        "unique_geometry_matches_reviewed": false,
+        "geometry_topology_valid": false,
+        "area_reconciled": false
+      },
+      "blockers": [
+        "The official village schedule and source-vintage geometries are not present under raw/boundaries.",
+        "The order's approximate 7,100 sq km wording and HMDA's 7,257 sq km summary remain to be reconciled."
+      ]
+    },
+    "HMR_2025": {
+      "status": "BLOCKED",
+      "geojson": "raw/boundaries/HMR_2025_CERTIFIED.geojson",
+      "legal_order": "G.O.Ms.No.68 MA&UD, 2025-03-12",
+      "checks": {
+        "included_schedule_has_1355_unique_rows": false,
+        "schedule_covers_104_mandals_and_11_districts": false,
+        "unique_geometry_matches_reviewed": false,
+        "36_excluded_villages_absent": false,
+        "geometry_topology_valid": false,
+        "area_reconciled": false
+      },
+      "blockers": [
+        "The 1,355 included and 36 excluded village schedules and source-vintage geometries are not present under raw/boundaries."
+      ]
+    }
+  }
+}
