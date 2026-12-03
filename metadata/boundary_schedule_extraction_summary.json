@@ -1,0 +1,72 @@
+{
+  "run_utc": "2026-12-03T15:04:43.788525+00:00",
+  "status": "UNREVIEWED_CANDIDATE_EXTRACTION",
+  "sources": [
+    {
+      "path": "raw/boundaries/source_documents/OT8.pdf",
+      "url": "https://www.hmda.gov.in/wp-content/uploads/2020/07/OT8.pdf",
+      "sha256": "ef2222efbd30488e9a2fd32df7c13e4f7d205e2f5f140e9ca111ac7fdcb9f7ed"
+    },
+    {
+      "path": "raw/boundaries/source_documents/G.O.Ms.No.68_HMDA_EXPANSION_GO_12-03-2025.pdf",
+      "url": "https://tg-bn-website-assets.flowwlabs.tech/GOs-and-ACTs/G.O.Ms.No.68_HMDA_EXPANSION_GO_12-03-2025.pdf",
+      "sha256": "63afdf002d944394a1fe517a065ae6a4573e09abaad481d0a3dedd52a3febbe9"
+    }
+  ],
+  "schedules": {
+    "HMDA_2008_GO_570": {
+      "extracted_row_count": 849,
+      "expected_row_count": 849,
+      "printed_serials_unique_and_sequential": true,
+      "rows_missing_mandal_or_village_text": 0,
+      "duplicate_normalized_schedule_triples": 0,
+      "schedule_row_status": "UNREVIEWED_TEXT_EXTRACTION",
+      "municipal_entities_outside_the_village_table": [
+        "Greater Hyderabad Municipal Corporation",
+        "Sangareddy Municipality",
+        "Bhuvanagiri Municipality"
+      ],
+      "candidate_output": "interim/boundaries/go_570_2008_schedule_extracted.csv"
+    },
+    "HMR_2025_GO_68_included": {
+      "extracted_row_count": 1355,
+      "expected_row_count": 1355,
+      "printed_serials_unique_and_sequential": false,
+      "rows_missing_mandal_or_village_text": 0,
+      "duplicate_normalized_schedule_triples": 1,
+      "schedule_row_status": "UNREVIEWED_TEXT_EXTRACTION",
+      "unique_explicit_district_cell_labels": [
+        "Hyderabad",
+        "Mahabubnagar",
+        "Medak",
+        "Nagarkurnool",
+        "Nalgonda",
+        "Rangareddy",
+        "Sangareddy",
+        "Siddipet",
+        "Vikarabad",
+        "Yadadri Bhuvanagiri"
+      ],
+      "candidate_output": "interim/boundaries/go_68_2025_included_schedule_extracted.csv"
+    },
+    "HMR_2025_GO_68_excluded": {
+      "extracted_row_count": 36,
+      "expected_row_count": 36,
+      "printed_serials_unique_and_sequential": true,
+      "rows_missing_mandal_or_village_text": 0,
+      "duplicate_normalized_schedule_triples": 0,
+      "schedule_row_status": "UNREVIEWED_TEXT_EXTRACTION",
+      "unique_explicit_district_cell_labels": [
+        "Rangareddy"
+      ],
+      "candidate_output": "interim/boundaries/go_68_2025_excluded_schedule_extracted.csv"
+    }
+  },
+  "review_notes": [
+    "PDF text extraction can contain OCR/transcription errors; every row still requires comparison with the source page.",
+    "No fuzzy name match is accepted automatically.",
+    "The included 2025 district column is vertically merged; labels are recorded only where text appears on a row.",
+    "No geometry membership, topology, legal area, or boundary certification is asserted by this extraction.",
+    "Extracted schedule CSV files are in the Git-ignored interim directory pending rights and row review."
+  ]
+}

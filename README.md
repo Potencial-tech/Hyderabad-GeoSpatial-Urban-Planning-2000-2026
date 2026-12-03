@@ -85,4 +85,15 @@ The analysis script intentionally does not create indices or claim results until
 Large source files, credentials and derived raster/vector datasets are not committed. Git tracks scripts, protocols, schemas and non-sensitive metadata. Preserve source licences and attribution. Never put CDS credentials, access tokens or personal data in the repository. Use Git LFS or controlled external storage only where the data licence permits and the project explicitly needs versioned large data.
 
 ## Current completion caveat
-The package consolidates previously created phase workflows and supplies a local run environment. This working copy has six official Census files for Hyderabad and Rangareddy in the ignored raw/ folders; that is partial coverage and is not committed to Git. Satellite scenes, TGRAC LULC geodata and certified metropolitan boundary polygons are not present. Successful analysis depends on acquiring the required sources locally and passing QA. The screenshot supplied shows the seven downloaded ZIP packages and the Phase 0 research audit workbook in the Windows folder; it does not show extracted dataset contents.
+This working copy has six official Census files for Hyderabad and Rangareddy in ignored raw folders; this is partial coverage and is not committed to Git. Official 2008 and 2025 boundary orders and TGRAC candidate layers were acquired and inventoried locally, but extracted schedules remain unreviewed and neither boundary is certified. Satellite scenes, TGRAC LULC geodata, GHSL, climate, mobility and agency records are not present. The only empirical result currently reproduced is a 2011 district-level Census profile for Hyderabad and Rangareddy. See [phase status](docs/PHASE_STATUS.md) and the [evidence-limited research draft](manuscript/Hyderabad_Geospatial_Research_Draft.md).
+
+## Cross-platform checks
+The GitHub Actions workflow installs the requirements after setting up Python, then compiles Python files, runs unit tests, runs the data-independent preflight, and performs a quick audit on both Ubuntu and Windows. A successful preflight means code-health checks ran; it can and should report `data_gate: BLOCKED` while empirical sources or certified boundaries are missing. To run the same checks locally, use the commands in `.github/workflows/ci.yml` from an environment with `requirements.txt` installed.
+
+## Limited descriptive analysis
+To reproduce the supported 2011 Census district-total profile from the locally acquired PCA workbooks:
+```bash
+python scripts/inspect_census_sources.py
+python scripts/analyze_census_2011_district_totals.py --run
+```
+The analysis validates internal count identities and writes a CSV, figure and run record under `outputs/`. The outputs are ignored by Git. They describe the 2011 Census districts only and are not an HMDA/HMR estimate or a time-series comparison.

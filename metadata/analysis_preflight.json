@@ -1,28 +1,113 @@
 {
-  "landsat_files": 0,
-  "census2001_files": 2,
-  "census2011_files": 4,
-  "tgrac_lulc_files": 0,
-  "ghsl_files": 0,
-  "sentinel2_files": 0,
-  "climate_files": 0,
-  "osm_files": 0,
-  "agency_files": 0,
-  "boundary_versions": {
-    "HMDA_2008": {
-      "status": "BLOCKED",
-      "file_present": false,
-      "checks_passed": false,
-      "geojson": "raw/boundaries/HMDA_2008_CERTIFIED.geojson"
+  "preflight_status": "PASS",
+  "preflight_note": "code preflight executed; empirical data are not required for this check",
+  "dataset_groups": {
+    "landsat": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/landsat",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
     },
-    "HMR_2025": {
-      "status": "BLOCKED",
-      "file_present": false,
-      "checks_passed": false,
-      "geojson": "raw/boundaries/HMR_2025_CERTIFIED.geojson"
+    "census2001": {
+      "status": "BLOCKED_PARTIAL_COVERAGE",
+      "folder": "raw/census2001",
+      "file_count": 2,
+      "files": [
+        "raw/census2001/DH_28_2001_HYD.pdf",
+        "raw/census2001/DH_28_2001_RAN.pdf"
+      ],
+      "note": "Local source register currently covers Hyderabad and Rangareddy only; complete boundary-based district/settlement coverage and a reviewed crosswalk are outstanding."
+    },
+    "census2011": {
+      "status": "BLOCKED_PARTIAL_COVERAGE",
+      "folder": "raw/census2011",
+      "file_count": 4,
+      "files": [
+        "raw/census2011/DDW_PCA2805_2011_MDDS with UI.xlsx",
+        "raw/census2011/DDW_PCA2806_2011_MDDS with UI.xlsx",
+        "raw/census2011/DH_2011_2805_PART_B_DCHB_HYDERABAD.pdf",
+        "raw/census2011/DH_2011_2806_PART_B_DCHB_RANGAREDDY.pdf"
+      ],
+      "note": "Local source register currently covers Hyderabad and Rangareddy only; complete boundary-based district/settlement coverage and a reviewed crosswalk are outstanding."
+    },
+    "tgrac_lulc": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/tgrac_lulc",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
+    },
+    "ghsl": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/ghsl",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
+    },
+    "sentinel2": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/sentinel2",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
+    },
+    "climate": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/climate",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
+    },
+    "osm": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/osm",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
+    },
+    "agency": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "folder": "raw/agency",
+      "file_count": 0,
+      "files": [],
+      "note": "no non-placeholder source files are present"
     }
   },
-  "certified_boundary_geojsons": 0,
-  "boundary_gate": "BLOCKED: certification, checks, or boundary files are incomplete",
-  "data_gate": "READY_FOR_INPUT_QA"
+  "boundary_versions": {
+    "HMDA_2008": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "manifest_status": "BLOCKED",
+      "file_present": false,
+      "checks_passed": false,
+      "geojson": "raw/boundaries/HMDA_2008_CERTIFIED.geojson",
+      "note": "required boundary file is missing: raw/boundaries/HMDA_2008_CERTIFIED.geojson"
+    },
+    "HMR_2025": {
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "manifest_status": "BLOCKED",
+      "file_present": false,
+      "checks_passed": false,
+      "geojson": "raw/boundaries/HMR_2025_CERTIFIED.geojson",
+      "note": "required boundary file is missing: raw/boundaries/HMR_2025_CERTIFIED.geojson"
+    }
+  },
+  "boundary_gate": "BLOCKED: one or more boundary versions are uncertified",
+  "data_gate": "BLOCKED: required empirical inputs or coverage are incomplete",
+  "blocked_dataset_groups": [
+    "landsat",
+    "census2001",
+    "census2011",
+    "tgrac_lulc",
+    "ghsl",
+    "sentinel2",
+    "climate",
+    "osm",
+    "agency"
+  ],
+  "blocked_boundary_versions": [
+    "HMDA_2008",
+    "HMR_2025"
+  ],
+  "empirical_analysis_run": false
 }

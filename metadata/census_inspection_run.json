@@ -1,0 +1,15 @@
+{
+  "run_utc": "2026-12-03T15:25:24.310591+00:00",
+  "source_file_count": 6,
+  "inspected_file_count": 6,
+  "checksum_match_count": 6,
+  "workbook_unit_record_count": 1248,
+  "workbook_variable_record_count": 188,
+  "census_geographic_scope": "Only sources presently in raw/census2001 and raw/census2011; no study-area-complete crosswalk is asserted.",
+  "status": "INSPECTED_WITH_COVERAGE_LIMITATIONS",
+  "outputs": [
+    "metadata/census_content_inventory.csv",
+    "metadata/census_admin_unit_coverage.csv",
+    "metadata/census_variable_inventory.csv"
+  ]
+}

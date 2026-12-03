@@ -5,6 +5,7 @@ import unittest
 import zipfile
 from pathlib import Path
 from unittest.mock import patch
+from pypdf import PdfWriter
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -76,12 +77,17 @@ class TestDocumentAudit(unittest.TestCase):
     def test_pdf_signature_and_eof_pass(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "dchb.pdf"
-            path.write_bytes(b"%PDF-1.7\nminimal test document\n%%EOF\n")
+            writer = PdfWriter()
+            writer.add_blank_page(width=612, height=792)
+            with path.open("wb") as stream:
+                writer.write(stream)
 
             result = audit_project.audit_pdf(path)
 
-        self.assertEqual(result["audit_status"], "PASSED")
-        self.assertIn("PDF signature", result["audit_notes"])
+        self.assertEqual(result["audit_status"], "WARNING")
+        self.assertEqual(result["page_count"], 1)
+        self.assertEqual(result["text_page_count"], 0)
+        self.assertIn("visual/OCR review", result["audit_notes"])
 
 
 class TestRasterAudit(unittest.TestCase):

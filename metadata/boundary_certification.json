@@ -14,8 +14,10 @@
         "area_reconciled": false
       },
       "blockers": [
-        "The official village schedule and source-vintage geometries are not present under raw/boundaries.",
-        "The order's approximate 7,100 sq km wording and HMDA's 7,257 sq km summary remain to be reconciled."
+        "The 849-row village schedule has been extracted from the official order but remains unreviewed against the PDF page images.",
+        "Exact mandal+village matching to the 972-feature TGRAC candidate produced 408 unique candidates, 440 unmatched rows, and 1 ambiguous row; do not treat candidates as legal membership.",
+        "The order's approximate 7,100 sq km wording and the approximately 7,257 sq km HMDA/TGRAC candidate area remain to be reconciled using an agreed area method and source-vintage geometry.",
+        "The TGRAC 972-village candidate has one invalid geometry, 16 missing candidate keys, and one duplicated candidate key."
       ]
     },
     "HMR_2025": {
@@ -31,7 +33,9 @@
         "area_reconciled": false
       },
       "blockers": [
-        "The 1,355 included and 36 excluded village schedules and source-vintage geometries are not present under raw/boundaries."
+        "The 1,355 included and 36 excluded schedule rows have been extracted from the official order but remain unreviewed against the PDF page images; the included schedule has a duplicate normalized row and printed serial anomalies.",
+        "Exact mandal+village matching to statewide TGRAC candidate attributes produced 371 unique candidates, 980 unmatched rows, and 4 ambiguous rows for included villages; the excluded list produced 10 unique candidates and 26 unmatched rows.",
+        "The candidate services do not establish source-vintage legal geometry, the 104-mandal/11-district schedule checks, or the required exclusion and area checks."
       ]
     }
   }

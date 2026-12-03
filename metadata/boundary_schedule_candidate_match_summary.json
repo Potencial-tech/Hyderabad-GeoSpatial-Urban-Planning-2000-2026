@@ -1,0 +1,48 @@
+{
+  "run_utc": "2026-12-03T15:21:55.877672+00:00",
+  "status": "EXACT_CANDIDATE_MATCHES_ONLY_NO_BOUNDARY_CERTIFIED",
+  "matching_rule": "Unicode normalization, casefolding, and punctuation/whitespace removal; exact mandal+village key only",
+  "fuzzy_matching_used": false,
+  "matches": {
+    "HMDA_2008_to_TIS_HMDA_ORR_GHMC_candidate": {
+      "output": "interim/boundaries/go_570_to_tis_hmda_candidate_matches.csv",
+      "schedule_row_count": 849,
+      "match_status_counts": {
+        "EXACT_PAIR_UNIQUE_CANDIDATE": 408,
+        "NO_EXACT_MANDAL_VILLAGE_CANDIDATE": 440,
+        "AMBIGUOUS_EXACT_MANDAL_VILLAGE_PAIR": 1
+      },
+      "rows_with_explicit_district_comparison": 0,
+      "rows_with_candidate_district_mismatch_review": 0,
+      "candidate_match_is_not_certification": true
+    },
+    "HMR_2025_included_to_TIS_2011_candidate": {
+      "output": "interim/boundaries/go_68_included_to_tis_candidate_matches.csv",
+      "schedule_row_count": 1355,
+      "match_status_counts": {
+        "NO_EXACT_MANDAL_VILLAGE_CANDIDATE": 980,
+        "EXACT_PAIR_UNIQUE_CANDIDATE": 371,
+        "AMBIGUOUS_EXACT_MANDAL_VILLAGE_PAIR": 4
+      },
+      "rows_with_explicit_district_comparison": 31,
+      "rows_with_candidate_district_mismatch_review": 0,
+      "candidate_match_is_not_certification": true
+    },
+    "HMR_2025_excluded_to_TIS_2011_candidate": {
+      "output": "interim/boundaries/go_68_excluded_to_tis_candidate_matches.csv",
+      "schedule_row_count": 36,
+      "match_status_counts": {
+        "NO_EXACT_MANDAL_VILLAGE_CANDIDATE": 26,
+        "EXACT_PAIR_UNIQUE_CANDIDATE": 10
+      },
+      "rows_with_explicit_district_comparison": 1,
+      "rows_with_candidate_district_mismatch_review": 0,
+      "candidate_match_is_not_certification": true
+    }
+  },
+  "review_notes": [
+    "Exact name/mandal agreement identifies candidates only; source geometry and administrative vintages remain unverified.",
+    "The 2025 schedule's vertically merged district cells are not assigned to every row by this script.",
+    "2008 legacy district names are not equated to later districts without a reviewed crosswalk."
+  ]
+}
