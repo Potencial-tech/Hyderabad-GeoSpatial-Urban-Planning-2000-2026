@@ -208,6 +208,8 @@ def audit_excel(path: Path) -> dict:
 
 
 def audit_pdf(path: Path) -> dict:
+    from pypdf import PdfReader
+
     with path.open("rb") as stream:
         header = stream.read(8)
         stream.seek(max(0, path.stat().st_size - 4096))
@@ -216,10 +218,30 @@ def audit_pdf(path: Path) -> dict:
         raise ValueError("missing PDF file signature")
     if b"%%EOF" not in trailer:
         raise ValueError("missing PDF end marker in final 4 KiB")
+    reader = PdfReader(str(path), strict=False)
+    page_count = len(reader.pages)
+    if page_count == 0:
+        raise ValueError("PDF has no pages")
+    text_page_count = 0
+    extraction_errors = 0
+    for page in reader.pages:
+        try:
+            if (page.extract_text() or "").strip():
+                text_page_count += 1
+        except Exception:
+            extraction_errors += 1
+    notes = [f"PDF parsed; {page_count} pages; {text_page_count} pages contain extractable text"]
+    if text_page_count < page_count:
+        notes.append("some pages need visual/OCR review")
+    if extraction_errors:
+        notes.append(f"text extraction errors on {extraction_errors} page(s)")
     return {
-        "audit_status": "PASSED",
-        "audit_notes": "PDF signature and end marker checked; page content not rendered",
+        "audit_status": "WARNING" if text_page_count < page_count or extraction_errors else "PASSED",
+        "audit_notes": "; ".join(notes),
         "pdf_version": header.decode("ascii", errors="replace").strip(),
+        "page_count": page_count,
+        "text_page_count": text_page_count,
+        "text_extraction_errors": extraction_errors,
     }
 
 

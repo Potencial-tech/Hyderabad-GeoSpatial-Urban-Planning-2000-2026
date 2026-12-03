@@ -1,0 +1,27 @@
+{
+  "run_utc": "2026-12-03T15:21:56.819713+00:00",
+  "status": "ATTRIBUTE_COMPARISON_COMPLETE_VINTAGE_RECONCILIATION_REQUIRED",
+  "candidate_only": true,
+  "TIS_vs_TIS_Query": {
+    "TIS_records": 10926,
+    "TIS_Query_records": 10926,
+    "TIS_unique_nonblank_vlgcd11": 10551,
+    "TIS_Query_unique_nonblank_vlgcd11": 10551,
+    "shared_vlgcd11_values": 10599,
+    "shared_values_unique_in_both": 10551,
+    "mismatched_fields_among_unique_shared_codes": {
+      "MANDAL_NAME": 4419,
+      "DISTRICT_NAME": 1156
+    },
+    "unique_normalized_district_mandal_village_keys_TIS": 10877,
+    "unique_normalized_district_mandal_village_keys_TIS_Query": 10837,
+    "shared_normalized_district_mandal_village_keys": 6206
+  },
+  "TIS_vs_LIS_Admin": {
+    "TIS_records": 10926,
+    "LIS_records": 10912,
+    "shared_normalized_district_mandal_village_keys": 8538,
+    "shared_DMV_1991_to_TIS_DMV_values": 10581,
+    "note": "Attribute-level overlap only; does not compare geometry or establish a shared vintage."
+  }
+}

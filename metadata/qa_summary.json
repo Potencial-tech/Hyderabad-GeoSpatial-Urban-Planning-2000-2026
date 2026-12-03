@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-03T13:05:45.637162+00:00",
-  "file_count": 6,
-  "total_bytes": 11552573,
+  "generated_utc": "2026-12-03T15:26:24.639715+00:00",
+  "file_count": 42,
+  "total_bytes": 40527063,
   "status_counts": {
-    "PASSED": 6,
-    "WARNING": 0,
+    "PASSED": 0,
+    "WARNING": 42,
     "FAILED": 0,
     "NOT_ACQUIRED": 0
   },
   "raw_dataset_status_counts": {
     "PASSED": 0,
-    "WARNING": 2,
+    "WARNING": 3,
     "FAILED": 0,
-    "NOT_ACQUIRED": 8
+    "NOT_ACQUIRED": 7
   },
-  "quick_inventory_only": false
+  "quick_inventory_only": true
 }
