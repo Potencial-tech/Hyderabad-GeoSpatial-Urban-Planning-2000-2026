@@ -1,0 +1,9 @@
+Source_ID,Source,URL,What_it_supports,Caveat
+S01,HMDA official website,https://www.hmda.gov.in/,Official statement of 2008 HMDA area and 2025 HMR expansion; GO numbers and area figures,Official authority; boundary geometries/annexures still required
+S02,TGRAC ArcGIS REST layer catalogue,https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/layers,"Candidate GHMC, ward, HMDA, ORR and RRR layers",Service layer vintage and geometry must be validated
+S03,TGRAC HMDA Boundary layer metadata,https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/52?f=pjson,Layer 52 named HMDA Boundary; polygon; service CRS WGS84 UTM 44N,Does not alone establish 2008 legal vintage
+S04,TGRAC GHMC Boundary layer,https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/45?f=pjson,Layer 45 named GHMC Boundary,Current boundary vintage/count needs confirmation
+S05,TGRAC Wards Municipality layer,https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/48?f=pjson,Ward polygons candidate,Ward reorganisation vintage/count needs confirmation
+S06,Hyderabad Urban Observatory spatial repository,https://hyderabad.urbanobservatory.in/maps/,Open spatial data repository; layer details identify source and licence,"Use as supplementary source, not legal boundary authority"
+S07,Hyderabad Urban Observatory data catalogue,https://data.hyderabad.urbanobservatory.in/,"HUDA boundary, mandal boundary and civic datasets listed",Some layers have older vintages; inspect metadata
+S08,OpenCity GHMC datasets,https://data.opencity.in/dataset?organization=greater-hyderabad-municipal-corporation,GHMC ward/zone/boundary KML and planning data listed,Secondary distribution; trace original GHMC source

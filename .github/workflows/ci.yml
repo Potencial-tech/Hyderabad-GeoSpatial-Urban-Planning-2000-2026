@@ -1,0 +1,16 @@
+name: Research package checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  python-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q scripts phase0_1_1/scripts phase0_1_2/scripts phase0_1_3/scripts phase0_2/scripts phase0_2_1/scripts
+      - run: python scripts/run_analysis.py --preflight
+      - run: python scripts/audit_project.py --quick

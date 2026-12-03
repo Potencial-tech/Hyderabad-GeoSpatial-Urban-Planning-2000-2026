@@ -1,0 +1,9 @@
+agency,requested_data,spatial_unit,time_resolution,period,format,priority,status
+HMDA,Master plan zoning land use permissions layout approvals ORR/RRR planning layers,Mandal/village/parcel,annual,2000-2026,GeoPackage/Shapefile/CSV/PDF,P1,To request
+GHMC,Traffic counts junction delay road inventory parking and public transport integration,Ward/road segment/junction,hourly/daily/annual,2000-2026,CSV/GIS/PDF,P1,To request
+Telangana Traffic Police,Traffic volume speed congestion queue and incident data,Intersection/corridor,hourly,2015-2026,CSV/GIS,P1,To request
+HMWSSB,Water production purchase supply distribution NRW and service coverage,Reservoir/zone/division,monthly/annual,2000-2026,CSV/GIS/PDF,P1,To request
+HMWSSB,STP capacity inflow treatment compliance sewer network coverage,STP/sewer zone,monthly/annual,2000-2026,CSV/GIS/PDF,P1,To request
+GHMC Engineering,Stormwater drains nala encroachments flood complaints and works,Ward/drain segment/event,event/annual,2000-2026,CSV/GIS/PDF,P2,To request
+TGERC/TGSPDCL,Electricity demand feeder/substation outage and load data,Feeder/substation,monthly/annual,2000-2026,CSV/GIS,P2,To request
+TSRTC,Route alignments stops fleet schedules ridership and service frequency,Route/stop,trip/daily/monthly,2000-2026,GTFS/CSV/GIS,P2,To request

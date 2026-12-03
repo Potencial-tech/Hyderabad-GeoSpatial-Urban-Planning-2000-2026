@@ -1,0 +1,11 @@
+dataset_id,theme,source_name,source_url,product_or_table,reference_period,download_date,license,original_filename,relative_path,crs,resolution_or_scale,spatial_coverage,temporal_coverage,processing_level,checksum_sha256,qa_status,qa_notes
+LANDSAT_C2_L2,land_use,USGS Landsat Collection 2 Level-2,https://www.usgs.gov/landsat-missions/landsat-data-access,,,,,,,,,,,NOT_ACQUIRED,
+CENSUS_2001_PCA,demography,Census of India,https://censusindia.gov.in/,,,,,,,,,,,NOT_ACQUIRED,
+CENSUS_2011_PCA,demography,Census of India,https://censusindia.gov.in/,,,,,,,,,,,NOT_ACQUIRED,
+TGRAC_LULC_2005_06,land_use,TGRAC,https://www.tgrac.telangana.gov.in/trac/landuse-datasets.php,2005-06,,,,,,,,,,NOT_ACQUIRED,
+TGRAC_LULC_2011_12,land_use,TGRAC,https://www.tgrac.telangana.gov.in/trac/landuse-datasets.php,2011-12,,,,,,,,,,NOT_ACQUIRED,
+GHSL_POP_BUILT,population_builtup,European Commission GHSL,https://human-settlement.emergency.copernicus.eu/,,,,,,,,,,,NOT_ACQUIRED,
+SENTINEL2_L2A,land_cover,Copernicus / Microsoft Planetary Computer,https://planetarycomputer.microsoft.com/,,,,,,,,,,,NOT_ACQUIRED,
+IMD_RAINFALL,climate,India Meteorological Department,https://imdpune.gov.in/,,,,,,,,,,,NOT_ACQUIRED,
+ERA5_LAND,climate,Copernicus Climate Data Store,https://cds.climate.copernicus.eu/,,,,,,,,,,,NOT_ACQUIRED,
+OSM_ROADS,transport,OpenStreetMap,https://download.geofabrik.de/asia/india/index.html,,,,,,,,,,,NOT_ACQUIRED,

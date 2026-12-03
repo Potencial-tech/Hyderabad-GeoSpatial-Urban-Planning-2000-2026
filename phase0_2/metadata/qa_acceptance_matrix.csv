@@ -1,0 +1,14 @@
+qa_id,check,required_evidence,pass_rule,severity
+QA-01,Provenance,URL/provider/retrieval timestamp/licence,All fields recorded,CRITICAL
+QA-02,Integrity,SHA-256 checksum,Checksum generated and stable,CRITICAL
+QA-03,Temporal coverage,Start/end dates and observation count,Matches stated coverage; gaps documented,CRITICAL
+QA-04,Spatial coverage,Extent and boundary intersection,Study footprint covered; gaps documented,CRITICAL
+QA-05,CRS,Declared CRS and coordinate units,CRS known; transformed with documented method,CRITICAL
+QA-06,Resolution/scale,Pixel size or map scale,Appropriate to research question; limitations declared,HIGH
+QA-07,Completeness,Null/nodata/empty feature proportion,Threshold declared per dataset and reported,HIGH
+QA-08,Validity,Geometry/raster metadata validity,No unexplained invalid geometries or corrupt rasters,CRITICAL
+QA-09,Duplicates,Duplicate IDs/features/records,Duplicates resolved or justified,HIGH
+QA-10,Classification consistency,Legend/class crosswalk,Comparable classes documented before change analysis,CRITICAL
+QA-11,Boundary compatibility,2008 and 2025 boundary version IDs,No silent boundary mixing,CRITICAL
+QA-12,Temporal comparability,Season/sensor/method differences,Comparable seasonal windows and harmonisation documented,CRITICAL
+QA-13,Independent validation,Reference sample/official comparison,Accuracy/uncertainty reported,HIGH

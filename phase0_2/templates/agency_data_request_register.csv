@@ -1,0 +1,7 @@
+agency,dataset_requested,period,spatial_unit,variables,format_requested,legal_or_access_basis,request_date,reference_number,status,follow_up,received_file,qa_status
+GHMC,Traffic counts and corridor speeds,2000-2026,road link/corridor,vehicle counts by class; speed; time-of-day; date,CSV plus GIS,To be determined,,,,,,
+Telangana Traffic Police,Traffic counts and junction performance,2000-2026,junction/corridor,turning counts; queue length; delay; incident logs,CSV plus GIS,To be determined,,,,,,
+TSRTC,Public transport operations,2000-2026,route/stop/trip,route geometry; schedules; ridership; frequency; fleet,GTFS/CSV/GIS,To be determined,,,,,,
+HMWSSB,Water and sewerage service performance,2000-2026,service zone/asset,capacity; supply hours; coverage; complaints; sewer overflow,CSV plus GIS,To be determined,,,,,,
+HMDA,Master plans and land-use permissions,2000-2026,planning zone/parcel,land-use zoning; permissions; layout approvals; development controls,GIS plus PDF/CSV,To be determined,,,,,,
+GHMC,Stormwater drains and flood incidents,2000-2026,drain/catchment/incident,drain geometry; capacity; flood depth; incident date,GeoPackage plus CSV,To be determined,,,,,,

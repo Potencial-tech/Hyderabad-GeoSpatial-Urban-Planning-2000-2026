@@ -1,0 +1,7 @@
+Layer_ID,Service_name,REST_layer_id,Geometry,Intended_use,Validation_status
+TGRAC_45,GHMC Boundary,45,Polygon,Candidate municipal boundary,Download; verify date and current notification
+TGRAC_48,Wards Municipality,48,Polygon,Ward-level unit,"Download; confirm ward count, names, vintage"
+TGRAC_49,Outer Ring Road - 1448 Sq. Km,49,Polygon,ORR reference polygon,Not a metropolitan legal boundary
+TGRAC_50,Outer Ring Road 1Km Buffer - 1605 Sq.Km,50,Polygon,ORR buffer reference,Not a metropolitan legal boundary
+TGRAC_51,Regional Ring Road - 8589 Sq.Km,51,Polygon,RRR planning reference,Not equivalent to HMR 2025 notified area
+TGRAC_52,HMDA Boundary,52,Polygon,Candidate HMDA boundary,Vintage unresolved; do not label as 2008 until area and legal source reconcile

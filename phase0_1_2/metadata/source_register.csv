@@ -1,0 +1,9 @@
+ID,Source,URL,Fields_or_evidence,Limitations
+S01,G.O.Ms.No.68,https://www.hmda.gov.in/wp-content/uploads/2020/07/HMDA-Expansion-GO-68.pdf,"2025 legal schedule: 1,355 villages, 104 mandals, 11 districts; 36 exclusions; area 10,472.723 sq km",Government notification is legal membership source
+S02,HMDA official summary,https://www.hmda.gov.in/,"Reports 2008 area 7,257 sq km and 2025 area 10,472.723 sq km",Summary; not polygon data
+S03,TGRAC TIS Village Boundary layer 10,https://tgrac.telangana.gov.in/arcgis/rest/services/TIS_Folder/Tank_Information_System/MapServer/10,"Polygon; vlgcd11, village, mandal, district, revenue name; source CRS WGS84 Lambert Conformal Conic",Broad Telangana village geometry candidate; vintage and completeness to verify
+S04,TGRAC HMDA VILLAGE layer 3,https://tgrac.telangana.gov.in/arcgis/rest/services/HMDA_Folder/HMDA/MapServer/3,"Polygon; village, new_mandal, new_distri, mandal, district, Juridictio",Limited Hyderabad extent; service vintage to verify
+S05,TGRAC RRR Village Boundary layer 79,https://tgrac.telangana.gov.in/arcgis/rest/services/RRR_Folder/RRR/MapServer/79,"Polygon; vlgcd11, VILLAGE_NAME, MANDAL_NAME, DISTRICT_NAME; EPSG:32644",Regional candidate; vintage and completeness to verify
+S06,TGRAC RRR Village Bounadry layer 72,https://tgrac.telangana.gov.in/arcgis/rest/services/RRR_Folder/RRR/MapServer/72,Additional village polygon layer with northern/southern RRR village categories,"RRR corridor subset, not HMR village universe"
+S07,TGRAC Master Administrative Boundary,https://tgrac.telangana.gov.in/arcgis/rest/services/Master_Administrative_Folder/Master_Administrative_Boundary/MapServer,"District, mandal and village layers",Independent cross-check; inspect attributes and vintages
+S08,BuildNow Government GO index,https://buildnow.telangana.gov.in/go-and-act/,Official listing for G.O.Ms.No.68 dated 12-03-2025,Use for official PDF download if HMDA file path changes

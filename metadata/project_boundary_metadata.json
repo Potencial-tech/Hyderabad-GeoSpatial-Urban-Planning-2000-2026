@@ -1,0 +1,26 @@
+{
+  "project": "Hyderabad Metropolitan Urban Research",
+  "phase": "0.1",
+  "package_status": "boundary acquisition bootstrap; no legal boundary certified",
+  "prepared": "2026-12-03",
+  "analysis_crs": "EPSG:32644",
+  "exchange_crs": "EPSG:4326",
+  "fixed_historical_boundary_target": {
+    "name": "HMDA_2008_FIXED",
+    "stated_area_km2": 7257,
+    "legal_reference": "G.O.Ms.No.570 MA&UD, 2008-08-25"
+  },
+  "expanded_boundary_target": {
+    "name": "HMR_2025_NOTIFIED",
+    "stated_area_km2": 10472.723,
+    "villages": 1355,
+    "mandals": 104,
+    "districts": 11,
+    "legal_reference": "G.O.Ms.No.68 MA&UD, 2025-03-12"
+  },
+  "grid": {
+    "primary_m": 500,
+    "sensitivity_m": 1000
+  },
+  "warning": "TGRAC layer 52 is only a candidate HMDA boundary until vintage and area reconcile; layer 51 is RRR reference 8589 sq km and is not the notified HMR 2025 boundary."
+}

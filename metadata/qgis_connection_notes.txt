@@ -1,0 +1,14 @@
+# QGIS manual connection references
+# Add Layer > Add ArcGIS REST Server Layer > New
+# URL:
+https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer
+#
+# Candidate sublayers:
+# 45 GHMC Boundary
+# 48 Wards Municipality
+# 49 ORR reference polygon
+# 50 ORR 1km buffer reference
+# 51 RRR reference polygon (8589 sq km; NOT HMR 2025)
+# 52 HMDA Boundary (vintage unconfirmed)
+#
+# Keep source service URLs and access dates in project metadata.

@@ -1,0 +1,17 @@
+Category,Acceptance criterion,Status
+Legal membership,"2025 included schedule = 1,355 unique village records",Pending
+Legal membership,2025 excluded schedule = 36 unique village records,Pending
+Legal membership,Included schedule = 104 mandals and 11 districts,Pending
+Matching,Every included village has exactly one reviewed polygon match,Pending
+Matching,All duplicate/ambiguous/unmatched names documented,Pending
+Geometry,No null or empty geometry,Pending
+Geometry,Geometry validity and repairs logged,Pending
+Geometry,No unexplained overlaps/gaps after dissolve,Pending
+Area,Planar EPSG:32644 area calculated,Pending
+Area,WGS84 geodesic area calculated,Pending
+Area,Difference from notified area explained,Pending
+2008,GO 570 schedule reconstructed against contemporary units,Pending
+2008,"7,257 vs approx. 7,100 sq km discrepancy documented",Pending
+Grid,500 m clipped grid created after boundary acceptance,Blocked
+Grid,1 km sensitivity grid created after boundary acceptance,Blocked
+Metadata,"Source, legal order, vintage, CRS, date and validation status stored",Pending

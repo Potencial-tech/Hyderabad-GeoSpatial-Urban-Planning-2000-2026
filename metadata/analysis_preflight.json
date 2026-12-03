@@ -1,0 +1,14 @@
+{
+  "landsat_files": 0,
+  "census2001_files": 1,
+  "census2011_files": 1,
+  "tgrac_lulc_files": 1,
+  "ghsl_files": 1,
+  "sentinel2_files": 1,
+  "climate_files": 1,
+  "osm_files": 1,
+  "agency_files": 1,
+  "certified_boundary_geojsons": 0,
+  "boundary_gate": "BLOCKED: no certified boundary GeoJSON found",
+  "data_gate": "READY_FOR_INPUT_QA"
+}

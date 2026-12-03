@@ -1,0 +1,17 @@
+project:
+  name: Hyderabad GeoSpatial Urban Planning 2000-2026
+  study_period: [2000, 2026]
+  scenario_horizons: [2030, 2040, 2047]
+  primary_boundary: HMDA_2008_CERTIFIED
+  expanded_boundary: HMR_2025_CERTIFIED
+  exchange_crs: EPSG:4326
+  analysis_crs: EPSG:32644
+  grid_sizes_m: [500, 1000]
+  provisional_bbox_wgs84: [76.8, 16.3, 78.8, 18.3]
+  timezone: Asia/Kolkata
+paths:
+  raw: raw
+  interim: interim
+  processed: processed
+  outputs: outputs
+  metadata: metadata

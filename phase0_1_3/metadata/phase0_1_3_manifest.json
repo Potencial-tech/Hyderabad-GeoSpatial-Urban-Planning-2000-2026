@@ -1,0 +1,37 @@
+{
+  "phase": "0.1.3",
+  "date": "2026-12-03",
+  "status": "workflow and scripts prepared; certified boundary and grids not generated",
+  "primary_2025_legal_reference": {
+    "order": "G.O.Ms.No.68",
+    "date": "2025-03-12",
+    "villages": 1355,
+    "mandals": 104,
+    "districts": 11,
+    "area_km2": 10472.723
+  },
+  "primary_2008_legal_reference": {
+    "order": "G.O.Ms.No.570",
+    "date": "2008-08-25",
+    "hmda_current_summary_area_km2": 7257,
+    "order_text_area_wording": "about 7,100 sq km",
+    "status": "reconciliation required"
+  },
+  "candidate_village_sources": [
+    "TGRAC TIS layer 10",
+    "TGRAC TIS Query layer 2",
+    "TGRAC LIS layer 40",
+    "TGRAC RRR layer 79",
+    "TGRAC HMDA layer 3"
+  ],
+  "crs": {
+    "exchange": "EPSG:4326",
+    "analysis": "EPSG:32644"
+  },
+  "grid": {
+    "primary_m": 500,
+    "sensitivity_m": 1000,
+    "stable_ids": "boundary_name_cell_size_utm_x_utm_y"
+  },
+  "certification_note": "No source geometry or schedule-to-polygon join was downloaded/validated in this execution. Do not treat this package as a certified GIS database."
+}

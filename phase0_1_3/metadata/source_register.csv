@@ -1,0 +1,9 @@
+ID,Source,URL,Evidence_or_fields,Caveat
+TIS10,TGRAC Tank Information System / Village Boundary,https://tgrac.telangana.gov.in/arcgis/rest/services/TIS_Folder/Tank_Information_System/MapServer/10,"vlgcd11, VILLAGE_NAME, MANDAL_NAME, DISTRICT_NAME, REVENUE_NAME; polygon; statewide extent; WGS84 Lambert Conformal Conic",Primary candidate; vintage and geometry must be validated
+TISQ2,TGRAC Tank Information System Query / Village_Boundary,https://tgrac.telangana.gov.in/arcgis/rest/services/TIS_Folder/Tank_Information_System_Query/MapServer/2,"vlgcd11, VILLAGE_NAME, MANDAL_NAME, DISTRICT_NAME; polygon; geographic extent",Independent cross-check; vintage unknown
+LIS40,TGRAC Land Information System / Village Boundary,https://tgrac.telangana.gov.in/arcgis/rest/services/LIS_Folder/LandInformationSystem/MapServer/40,"District, Mandal, Village, DMV_1991; polygon; EPSG:4326",Independent cross-check; DMV_1991 code vintage
+RRR79,TGRAC RRR / Village Boundary,https://tgrac.telangana.gov.in/arcgis/rest/services/RRR_Folder/RRR/MapServer/79,"vlgcd11, VILLAGE_NAME, MANDAL_NAME, DISTRICT_NAME; polygon; EPSG:32644",Regional subset; do not assume full HMR coverage
+HMDA3,TGRAC HMDA / VILLAGE,https://tgrac.telangana.gov.in/arcgis/rest/services/HMDA_Folder/HMDA/MapServer/3,"Village, New_Mandal, New_Distri, Mandal, District, Juridictio",HMDA-specific candidate; vintage and extent need inspection
+HMDA-GO68,HMDA G.O.Ms.No.68,https://www.hmda.gov.in/wp-content/uploads/2020/07/HMDA-Expansion-GO-68.pdf,2025 legal included/excluded village schedule,Legal membership source
+HMDA-GO570,HMDA G.O.Ms.No.570,https://www.hmda.gov.in/wp-content/uploads/2020/07/OT8.pdf,2008 legal declaration and schedule,Legal historical membership source
+HMDA-HOME,HMDA official homepage,https://www.hmda.gov.in/,"Reports 2008: 7,257 km²; 2025: 10,472.723 km², 1,355 villages, 104 mandals, 11 districts",Summary statement; reconcile with legal schedules

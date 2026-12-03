@@ -1,0 +1,6 @@
+REST_ID,Layer_name,Geometry,Intended_use,Validation_note
+45,GHMC Boundary,Polygon,Candidate GHMC geometry,Download; inspect features and compare current official ward/municipal notification
+48,Wards Municipality,Polygon,Ambiguous ward/municipal layer,Inspect fields and count; do not assume this is GHMC ward layer
+51,Regional Ring Road - 8589 Sq. Km,Polygon,RRR planning reference only,Not 2025 HMR legal boundary
+52,HMDA Boundary,Polygon,Candidate HMDA geometry,Vintage unresolved; compare geometry area and legal village schedule
+55,Ward Boundary,Polygon,Candidate ward polygons,"Verify current ward count, source date and notification"

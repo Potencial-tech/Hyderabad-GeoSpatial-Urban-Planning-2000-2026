@@ -1,0 +1,57 @@
+{
+  "phase": "0.1.2",
+  "date": "2026-12-03",
+  "status": "source discovery and workflow prepared; actual feature downloads and schedule join pending local execution",
+  "legal_2025": {
+    "go": "G.O.Ms.No.68",
+    "date": "2025-03-12",
+    "included_villages": 1355,
+    "mandals": 104,
+    "districts": 11,
+    "area_sq_km": 10472.723,
+    "excluded_villages": 36
+  },
+  "candidate_layers": [
+    {
+      "service": "TIS_Folder/Tank_Information_System",
+      "layer_id": 10,
+      "name": "Village Boundary",
+      "crs": "WGS84 Lambert Conformal Conic",
+      "key_fields": [
+        "vlgcd11",
+        "VILLAGE_NAME",
+        "MANDAL_NAME",
+        "DISTRICT_NAME",
+        "REVENUE_NAME"
+      ]
+    },
+    {
+      "service": "HMDA_Folder/HMDA",
+      "layer_id": 3,
+      "name": "VILLAGE",
+      "crs": "EPSG:4326",
+      "key_fields": [
+        "Village",
+        "New_Mandal",
+        "New_Distri",
+        "Mandal",
+        "District",
+        "Juridictio"
+      ]
+    },
+    {
+      "service": "RRR_Folder/RRR",
+      "layer_id": 79,
+      "name": "Village Boundary",
+      "crs": "EPSG:32644",
+      "key_fields": [
+        "vlgcd11",
+        "VILLAGE_NAME",
+        "MANDAL_NAME",
+        "DISTRICT_NAME",
+        "REVENUE_NAME"
+      ]
+    }
+  ],
+  "validation_rule": "Only exact district+mandal+village matches are auto-listed; all ambiguous or unmatched rows require manual documented review."
+}
