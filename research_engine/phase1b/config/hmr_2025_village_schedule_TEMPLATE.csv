@@ -1,0 +1,2 @@
+district,mandal,village,village_code_optional,source_page,schedule_status,notes
+,,,,,TEMPLATE_ONLY,"Populate all 1,355 village rows from Notification-II to G.O.Ms.No.68. Do not infer missing rows."

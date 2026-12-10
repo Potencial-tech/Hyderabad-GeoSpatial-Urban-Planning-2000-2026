@@ -1,0 +1,21 @@
+{
+  "study_title": "An Integrated Geo-Spatial Framework for Urban Design, Planning and Metropolitan Management: An Empirical Assessment of Hyderabad Metropolitan Region, Telangana, India (2000\u20132026)",
+  "fixed_historical_frame": {
+    "name": "HMDA 2008 jurisdiction",
+    "area_km2_reported": 7257,
+    "legal_reference": "G.O.Ms.No.570, 25 August 2008",
+    "status": "Candidate frame; official GIS polygon and gazette schedule must be independently obtained and validated."
+  },
+  "expanded_frame": {
+    "name": "Expanded HMR 2025",
+    "area_km2_reported": 10472.723,
+    "legal_reference": "G.O.Ms.No.68, 12 March 2025",
+    "status": "Candidate frame; official GIS polygon and village/mandal schedules must be independently obtained and validated."
+  },
+  "urban_core": {
+    "name": "GHMC",
+    "status": "Nested analysis frame; boundary vintage must be recorded per layer."
+  },
+  "critical_rule": "Do not compare raw area totals across changing administrative boundaries as if they represent urban growth. Use a fixed 2008 HMDA polygon for longitudinal change, then report expanded 2025 HMR as a separate contemporary planning frame.",
+  "placeholder_aoi": "The rough bounding box used in the earlier Phase 0 GEE inventory is NOT an official boundary and must not be used for definitive clipping or area statistics."
+}

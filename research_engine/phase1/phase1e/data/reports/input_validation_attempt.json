@@ -1,0 +1,163 @@
+{
+  "status": "failed",
+  "manifest": "phase1e/config/raster_manifest.csv",
+  "zones": "phase1c/data/standardized/HYD-LKR-003.gpkg",
+  "rows": 30,
+  "checks": [
+    {
+      "layer_id": "HYD-GHSL-BS-2000",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2000",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2005",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2005",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2010",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2010",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2015",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2015",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2020",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2020",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2025",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2025",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2016",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2017",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2018",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2019",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2020",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2021",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2022",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2023",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2024",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2025",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-DW-2026",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2000",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2005",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2010",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2015",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2020",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2025",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    },
+    {
+      "layer_id": "HYD-LS-2026",
+      "status": "skipped",
+      "reason": "Manifest status is not ready/approved_for_analysis"
+    }
+  ],
+  "errors": [
+    "Zones layer must contain unique zone_id",
+    "Zones layer must include boundary_status",
+    "Zones must carry boundary_release_id"
+  ]
+}

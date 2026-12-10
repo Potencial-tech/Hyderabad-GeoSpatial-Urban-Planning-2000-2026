@@ -1,0 +1,160 @@
+{
+  "status": "blocked_pending_inputs",
+  "manifest": "phase1e/config/raster_manifest.csv",
+  "record_count": 30,
+  "verified_count": 0,
+  "pending_count": 30,
+  "errors": [],
+  "checks": [
+    {
+      "layer_id": "HYD-GHSL-BS-2000",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2000",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2005",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2005",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2010",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2010",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2015",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2015",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2020",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2020",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-BS-2025",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-GHSL-POP-2025",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2016",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2017",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2018",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2019",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2020",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2021",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2022",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2023",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2024",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2025",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-DW-2026",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2000",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2005",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2010",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2015",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2020",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2025",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    },
+    {
+      "layer_id": "HYD-LS-2026",
+      "status": "pending",
+      "reason": "pending_boundary_and_export"
+    }
+  ]
+}

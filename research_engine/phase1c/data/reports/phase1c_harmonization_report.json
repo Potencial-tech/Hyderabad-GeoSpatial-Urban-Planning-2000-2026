@@ -1,0 +1,59 @@
+{
+  "created_at_utc": "2026-12-10T02:41:26.300066+00:00",
+  "analysis_crs": "EPSG:32644",
+  "layers": [
+    {
+      "layer_id": "HYD-LKR-003",
+      "status": "STANDARDIZED",
+      "input_path": "/mnt/data/Hyderabad_GeoData_Acquisition_Engine_Phase1/data/raw/lakeer/HYD-LKR-003_Metro_Stations.geojson",
+      "source_sha256": "8c7028cbb89800e87aaa54cd365d3569de25981811bfef56f90958651ac71c9d",
+      "output_path": "phase1c/data/standardized/HYD-LKR-003.gpkg",
+      "storage_format": "GeoPackage fallback (install pyarrow for GeoParquet)",
+      "features": 25,
+      "source_crs": "EPSG:4326",
+      "exchange_crs": "EPSG:4326",
+      "analysis_crs": "EPSG:32644",
+      "geometry_types": [
+        "Point"
+      ],
+      "invalid_before_repair": 0,
+      "total_area_km2_metric": null,
+      "feature_uid_unique": true
+    },
+    {
+      "layer_id": "HYD-ADMIN-2008",
+      "status": "PENDING_INPUT",
+      "features": 0,
+      "message": "No local input_path; no data fabricated."
+    },
+    {
+      "layer_id": "HYD-ADMIN-2025",
+      "status": "PENDING_INPUT",
+      "features": 0,
+      "message": "No local input_path; no data fabricated."
+    },
+    {
+      "layer_id": "HYD-GHMC-WARDS",
+      "status": "PENDING_INPUT",
+      "features": 0,
+      "message": "No local input_path; no data fabricated."
+    },
+    {
+      "layer_id": "HYD-TGRAC-VILLAGES",
+      "status": "PENDING_INPUT",
+      "features": 0,
+      "message": "No local input_path; no data fabricated."
+    },
+    {
+      "layer_id": "HYD-TGRAC-MANDALS",
+      "status": "PENDING_INPUT",
+      "features": 0,
+      "message": "No local input_path; no data fabricated."
+    }
+  ],
+  "summary": {
+    "standardized": 1,
+    "pending": 5,
+    "missing": 0
+  }
+}

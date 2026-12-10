@@ -1,0 +1,9 @@
+{
+  "HMDA_GO_570": "https://www.hmda.gov.in/wp-content/uploads/2020/07/OT8.pdf",
+  "HMDA_GO_68": "https://www.hmda.gov.in/gos-acts/",
+  "GO_68_mirror": "https://naredcotelangana.com/wp-content/uploads/2025/04/G.O.Ms_.No_.68-dt.12.03.2025-HMDA-Act-2008-Act-No.8-of-2008-Declaration-of-Hyderabad-Metropolitan-Region-2.pdf",
+  "TGRAC_GWP_layer_index": "https://tgrac.telangana.gov.in/arcgis/rest/services/GWP_Folder/GWP/MapServer/layers",
+  "TGIIC_village_layer": "https://tgrac.telangana.gov.in/arcgis/rest/services/TGIIC_Folder/BaseLayers/MapServer/4",
+  "TCUR_service": "https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer",
+  "GHMC_GIS_service": "https://gisserver.neogeoinfo.in/server/rest/services/GHMC/ghmc_hyd/MapServer"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "tgrac_village_gwp",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/GWP_Folder/GWP/MapServer/5?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "tgrac_mandal_gwp",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/GWP_Folder/GWP/MapServer/4?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "tgiic_village",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/TGIIC_Folder/BaseLayers/MapServer/4?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "tcur_hmda_candidate",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/52?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "tcur_ghmc_candidate",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/45?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "tcur_wards_candidate",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='tgrac.telangana.gov.in', port=443): Max retries exceeded with url: /arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/55?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='tgrac.telangana.gov.in', port=443): Failed to resolve 'tgrac.telangana.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "ghmc_municipal_candidate",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='gisserver.neogeoinfo.in', port=443): Max retries exceeded with url: /server/rest/services/GHMC/ghmc_hyd/MapServer/4?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='gisserver.neogeoinfo.in', port=443): Failed to resolve 'gisserver.neogeoinfo.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+    "key": "ghmc_wards_candidate",
+    "status": "FAILED",
+    "error": "HTTPSConnectionPool(host='gisserver.neogeoinfo.in', port=443): Max retries exceeded with url: /server/rest/services/GHMC/ghmc_hyd/MapServer/11?f=pjson (Caused by NameResolutionError(\"HTTPSConnection(host='gisserver.neogeoinfo.in', port=443): Failed to resolve 'gisserver.neogeoinfo.in' ([Errno -3] Temporary failure in name resolution)\"))"
+  }
+]

@@ -1,0 +1,4 @@
+frame_id,reviewer_name,reviewer_role,review_date,legal_notification_checked,schedule_completeness_checked,village_code_crosswalk_checked,geometry_qa_report,exceptions,decision,signature_or_reference
+hmda2008,,,,,,,,,PENDING,
+hmr2025,,,,,,,,,PENDING,
+ghmc_wards,,,,,,,,,PENDING,

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "overall_status": "blocked_pending_authoritative_inputs_and_authenticated_earth_engine",
+  "boundary_layers_attempted": 8,
+  "boundary_layers_downloaded": 0,
+  "boundary_frames_approved": 0,
+  "earth_engine_tasks_submitted": 0,
+  "planned_raster_records": 30,
+  "raster_records_verified": 0,
+  "raster_records_pending": 30,
+  "zonal_analysis_executed_on_hyderabad_zones": false,
+  "epoch_maps_rendered": 0,
+  "empirical_tables_generated": 0,
+  "automated_tests_passed": 15,
+  "automated_tests_failed": 0,
+  "synthetic_data_used_for_empirical_findings": false
+}

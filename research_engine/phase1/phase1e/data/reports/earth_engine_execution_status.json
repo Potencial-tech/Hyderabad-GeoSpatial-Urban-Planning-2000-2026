@@ -1,0 +1,13 @@
+{
+  "status": "not_executed",
+  "date": "2026-12-10",
+  "reason": "Earth Engine Python API is not installed; no Earth Engine credentials/configuration or approved boundary asset ID are available in this runtime.",
+  "scripts_prepared": [
+    "phase1e/gee/export_ghsl_baseline.js",
+    "phase1e/gee/export_landsat_composites.js",
+    "phase1e/gee/export_dynamic_world.js"
+  ],
+  "syntax_check": "passed",
+  "tasks_submitted": 0,
+  "tasks_completed": 0
+}

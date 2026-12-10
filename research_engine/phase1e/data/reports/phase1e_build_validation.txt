@@ -1,0 +1,4 @@
+Phase 1E build validation
+- Package assembled from Phase 1A-1D project directory.
+- Synthetic tests are executed separately; no Hyderabad empirical observations generated.
+- Official boundary release remains pending per Phase 1D completion report.
