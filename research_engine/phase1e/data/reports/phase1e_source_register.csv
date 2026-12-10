@@ -1,0 +1,7 @@
+source_id,product,provider,official_url,coverage_or_epochs,resolution,role,caveat
+S1,GHSL-BUILT-S R2023A,European Commission JRC,https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php,1975-2030 five-year epochs,100m,Historical built-up surface,Spatial-temporal interpolation/extrapolation; distinguish 2025/2030 projections
+S2,GHSL-POP R2023A,European Commission JRC,https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2023A_GHS_POP,1975-2030 five-year epochs,100m,Historical population estimates,2025/2030 projections; gridded disaggregation
+S3,Dynamic World V1,WRI and Google,https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1,2015-06-27 onward,10m,Land-cover probabilities and labels,Per-image predictions; confidence threshold and seasonal window matter
+S4,Landsat Collection 2 Level-2,USGS,https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products,1982 onward by sensor,30m optical,Independent reflectance/thermal composites,Apply QA_PIXEL mask and documented scale factors; sensor continuity issues
+S5,ESA WorldCover 2020/2021,ESA,https://esa-worldcover.org/en/data-access,2020 and 2021,10m,Independent land-cover snapshots,Only two annual snapshots; validation report reports 74.4% overall accuracy for 2020 product
+S6,WorldPop Global2 R2025A,WorldPop,https://api.worldpop.org/v3/about,2015-2030 annual,~100m,Recent population sensitivity series,Separate product family; do not splice with GHSL without validation

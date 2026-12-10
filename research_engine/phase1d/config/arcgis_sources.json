@@ -1,0 +1,10 @@
+{
+  "tgrac_village_gwp": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/GWP_Folder/GWP/MapServer/5", "description": "TGRAC GWP village polygon candidate; reconcile to official codes and Gazette schedule"},
+  "tgrac_mandal_gwp": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/GWP_Folder/GWP/MapServer/4", "description": "TGRAC GWP mandal polygon candidate"},
+  "tgiic_village": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/TGIIC_Folder/BaseLayers/MapServer/4", "description": "TGIIC village polygon candidate; Census 2011 attributes noted in service metadata"},
+  "tcur_hmda_candidate": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/52", "description": "TGRAC HMDA boundary candidate; not legal proof by itself"},
+  "tcur_ghmc_candidate": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/45", "description": "TGRAC GHMC boundary candidate"},
+  "tcur_wards_candidate": {"url": "https://tgrac.telangana.gov.in/arcgis/rest/services/TCUR_Folder/TCUR_Telangana_Core_Urban_Region_V2/MapServer/55", "description": "TGRAC ward polygon candidate; vintage requires verification"},
+  "ghmc_municipal_candidate": {"url": "https://gisserver.neogeoinfo.in/server/rest/services/GHMC/ghmc_hyd/MapServer/4", "description": "GHMC municipal corporation boundary service"},
+  "ghmc_wards_candidate": {"url": "https://gisserver.neogeoinfo.in/server/rest/services/GHMC/ghmc_hyd/MapServer/11", "description": "GHMC ward boundary service; vintage and ward scheme require verification"}
+}

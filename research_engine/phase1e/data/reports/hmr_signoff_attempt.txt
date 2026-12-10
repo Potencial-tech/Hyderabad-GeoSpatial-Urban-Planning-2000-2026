@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/data/Hyderabad_GeoData_Acquisition_Engine_Phase1/phase1d/src/validate_signoff.py", line 18, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/Hyderabad_GeoData_Acquisition_Engine_Phase1/phase1d/src/validate_signoff.py", line 17, in main
+    p=argparse.ArgumentParser();p.add_argument('--signoff',required=True);p.add_argument('--frame',choices=['hmda2008','hmr2025','ghmc_wards'],required=True);a=p.parse_args();print(json.dumps(validate(a.signoff,a.frame),indent=2))
+                                                                                                                                                                                                ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/Hyderabad_GeoData_Acquisition_Engine_Phase1/phase1d/src/validate_signoff.py", line 11, in validate
+    if missing: raise ValueError('Human sign-off incomplete: '+', '.join(missing))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Human sign-off incomplete: reviewer_name, reviewer_role, review_date, legal_notification_checked, schedule_completeness_checked, village_code_crosswalk_checked, geometry_qa_report, signature_or_reference

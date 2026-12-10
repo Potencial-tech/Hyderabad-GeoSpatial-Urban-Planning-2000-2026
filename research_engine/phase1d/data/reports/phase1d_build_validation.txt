@@ -1,0 +1,2 @@
+Build validation scope: Python syntax compilation and automated synthetic unit tests.
+No Hyderabad boundary or other empirical result is asserted by these tests.

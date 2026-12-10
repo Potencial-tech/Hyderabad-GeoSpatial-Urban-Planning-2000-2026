@@ -1,0 +1,9 @@
+indicator_id,indicator,definition,unit,required_inputs,method,interpretation_caution
+E01,built_up_surface_total,Sum of GHSL built_surface within zone,km2,GHSL-BUILT-S raster,Sum pixel built_surface_m2 divided by 1e6,Product estimates not direct footprint area
+E02,built_up_fraction,Sum built_surface divided by zone area,percent,GHSL-BUILT-S raster + zones,100 * built_surface_m2 sum / zone area m2,Do not exceed 100 without investigating grid alignment or product semantics
+E03,built_up_change,Later minus earlier built-up surface,km2,Two matched GHSL epochs,Later total minus earlier total,Use same product version and fixed boundary
+E04,built_up_growth_rate,Compound annual growth rate,percent_per_year,Two matched GHSL epochs,((later/earlier)^(1/years)-1)*100,Undefined when baseline is zero
+E05,land_cover_share,Class pixel area / valid classified pixel area,percent,Dynamic World label + probability,Area weighted class share after confidence mask,Threshold sensitivity and class confusion required
+E06,population_density,Population grid sum / zone km2,persons_per_km2,Population raster + zones,Population estimate sum divided by zone area,Population grids are modelled estimates
+E07,valid_pixel_coverage,Valid raster area / zone area,percent,Raster + zones,Valid pixel count times pixel area / zone area,Low coverage must suppress or qualify indicator
+E08,patch_metrics,Patch count/size/edge metrics,see method,Consistent binary built-up raster,Connected components on fixed grid,Resolution and connectivity rule materially affect results

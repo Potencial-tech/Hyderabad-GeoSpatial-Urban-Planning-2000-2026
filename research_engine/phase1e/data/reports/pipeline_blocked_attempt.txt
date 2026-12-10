@@ -1,0 +1,1 @@
+BLOCKED: no raster records are marked ready. Acquire approved boundary, run GEE exports, populate SHA-256 values, then rerun.

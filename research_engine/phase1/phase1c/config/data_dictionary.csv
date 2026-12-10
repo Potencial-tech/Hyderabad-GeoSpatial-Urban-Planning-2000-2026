@@ -1,0 +1,13 @@
+field,type,description
+feature_uid,string,Deterministic feature identifier derived from source/layer/source feature key
+layer_id,string,Canonical catalogue identifier
+source_id,string,Identifier of the upstream source
+source_url,string,URL of the dataset or service endpoint
+source_vintage,string,Publication or observation vintage; unknown must remain explicit
+license,string,Reuse licence or verification status
+source_crs,string,CRS declared by source or detected by driver
+analysis_crs,string,Projected CRS used for metric analysis (EPSG:32644)
+ingested_at_utc,string,UTC ingestion timestamp
+source_feature_key,string,Original source feature identifier where available
+source_attributes_json,string,Unmodified source attributes serialised as JSON
+geometry,geometry,Feature geometry; stored in GeoParquet and PostGIS

@@ -1,0 +1,512 @@
+{
+  "release": "Hyderabad Metropolitan GeoData Engine Phase 1D",
+  "file_count": 101,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 104,
+      "sha256": "316f62c8b28b4f6b33f9bddd7c2663cef333cc0cdd988d15c964c02dbbb2c85e"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2018,
+      "sha256": "3f33478e2882a3a01b532456b8cacbc63bdee9295dbac103550a92a3c0fc5309"
+    },
+    {
+      "path": "config/boundary_policy.json",
+      "size_bytes": 1333,
+      "sha256": "db68977c57f835cfe9d45a381aa4a96b2539913aa8229cca1e19d4f1da3f87d2"
+    },
+    {
+      "path": "config/dataset_catalog.csv",
+      "size_bytes": 20879,
+      "sha256": "afcb21e645375057bfff39a4921c2de7270567816e33df8168ccc419839cb03a"
+    },
+    {
+      "path": "data/processed/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/raw/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/raw/lakeer/HYD-LKR-003_Metro_Stations.geojson",
+      "size_bytes": 5060,
+      "sha256": "8c7028cbb89800e87aaa54cd365d3569de25981811bfef56f90958651ac71c9d"
+    },
+    {
+      "path": "data/reports/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/reports/HYD-LKR-003_download_record.json",
+      "size_bytes": 1282,
+      "sha256": "ff0e21acfc297cdb236fe2481f7a009f1ca88d8301cd4c3086e224a21e43f64a"
+    },
+    {
+      "path": "data/reports/build_validation.txt",
+      "size_bytes": 2747,
+      "sha256": "f424fc8239e39d592a1ba55ff6ce77aa9f037895ba1ae1285ace5ae64a60ec2a"
+    },
+    {
+      "path": "data/reports/catalogue_audit.json",
+      "size_bytes": 438,
+      "sha256": "c84b75f2f512765ab8a4c213d98fab25f53d1370d86bcbd87a076fd80c4f60fd"
+    },
+    {
+      "path": "data/reports/package_build_summary.json",
+      "size_bytes": 1031,
+      "sha256": "3177ef632479eb103d7d532229511d7d373cdf84221989598b7e315d4d4c8e99"
+    },
+    {
+      "path": "docs/ACQUISITION_GUIDE.md",
+      "size_bytes": 4400,
+      "sha256": "41836342536fe8c43e299b1b5ab922bfb81a6e40e1c64294d102f93861e878fa"
+    },
+    {
+      "path": "logs/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase1b/README.md",
+      "size_bytes": 159,
+      "sha256": "61bb768c10a63c2574892cd5b3367b880ef8f7c558f5ba79638917acbbff207f"
+    },
+    {
+      "path": "phase1b/config/boundary_sources.csv",
+      "size_bytes": 5066,
+      "sha256": "09ea52f07589711224312dab6f451dfbb9a19adca97711bcd7d5c4f6d11f9fc0"
+    },
+    {
+      "path": "phase1b/config/hmda_2008_village_schedule_TEMPLATE.csv",
+      "size_bytes": 188,
+      "sha256": "8233367ac321eeedb31aa2509141ed34d5e589866b9b17298ad7437aff79422b"
+    },
+    {
+      "path": "phase1b/config/hmr_2025_excluded_36.csv",
+      "size_bytes": 6475,
+      "sha256": "c308ed3372f38ac55b00afb7155b7f3345e5010ddf861a7920cfffe0bc9b672e"
+    },
+    {
+      "path": "phase1b/config/hmr_2025_village_schedule_TEMPLATE.csv",
+      "size_bytes": 200,
+      "sha256": "c698deac624bc156522ebb84c2b157d27fef4127054040e28b3321885e3db57f"
+    },
+    {
+      "path": "phase1b/config/source_urls.json",
+      "size_bytes": 785,
+      "sha256": "e3a886a5985a063cb06b16edc7ba5016cc62908c6ee4ef4c9048c6aac71fc332"
+    },
+    {
+      "path": "phase1b/data/reports/PHASE1B_COMPLETION_REPORT.md",
+      "size_bytes": 3625,
+      "sha256": "e0f5a4a30e483d40c638b9239bef9f8f2a84326e4250e18d618d925df39777a9"
+    },
+    {
+      "path": "phase1b/data/reports/phase1b_build_validation.txt",
+      "size_bytes": 1270,
+      "sha256": "59f90809f0f0e6aa21d8874d0e4d9bfad21ef7aaa93f0c7cf7cc594e5a324ccb"
+    },
+    {
+      "path": "phase1b/docs/PHASE1B_BOUNDARY_ACQUISITION.md",
+      "size_bytes": 6739,
+      "sha256": "269d5554106d723f5cab3a07457b28ae28f14331d08d49e271532dd8b484687a"
+    },
+    {
+      "path": "phase1b/src/build_boundary_frames.py",
+      "size_bytes": 3695,
+      "sha256": "c5acd10c9076b23bccf983a55e8ee86ad597113b814d7dae7e5eaa1d19884e2a"
+    },
+    {
+      "path": "phase1b/src/download_arcgis_rest.py",
+      "size_bytes": 5412,
+      "sha256": "d877d3ad8923cb4dce19b2692830276ba8e0013ced50b34aa4882706c27274f3"
+    },
+    {
+      "path": "phase1b/src/qa_boundaries.py",
+      "size_bytes": 977,
+      "sha256": "c7d36e0a434100e03bda979ebe90446794089bec003af631b1709d23469e88f9"
+    },
+    {
+      "path": "phase1b/tests/test_phase1b_config.py",
+      "size_bytes": 936,
+      "sha256": "ecd47e9f0f6f62b262bd88a10c5a142ca5cacdd9e1d110ffcf75fc4a40961938"
+    },
+    {
+      "path": "phase1c/README.md",
+      "size_bytes": 2971,
+      "sha256": "2ad85b3fe7c67224244a9a76fb9cecb2c558725f9d4fdd569133dbe34bace6d8"
+    },
+    {
+      "path": "phase1c/config/boundary_registry.csv",
+      "size_bytes": 286,
+      "sha256": "e03da44b96659a887a9a71c7531bed62661822c401ab4362d96d0f2170d2e950"
+    },
+    {
+      "path": "phase1c/config/data_dictionary.csv",
+      "size_bytes": 820,
+      "sha256": "594ff6ce522c600183ddc82030cfa5d32f9a80f03682a2c6cb742dec833f92c8"
+    },
+    {
+      "path": "phase1c/config/layer_manifest.csv",
+      "size_bytes": 1609,
+      "sha256": "cc8e5b28067688781a7ccda956168709b4a8f8ec2d82f7c3937ef77eca76dba6"
+    },
+    {
+      "path": "phase1c/data/reports/PHASE1C_COMPLETION_REPORT.md",
+      "size_bytes": 2626,
+      "sha256": "46f400da668a3900dc59b66b8cc8d1c133d4a58ae03f9863436e772d34b549bc"
+    },
+    {
+      "path": "phase1c/data/reports/phase1c_harmonization_report.json",
+      "size_bytes": 1733,
+      "sha256": "31fd86f46163b4d90650e4d475ff4cf16b0798b983b26f263abbcbdaac022682"
+    },
+    {
+      "path": "phase1c/data/standardized/HYD-LKR-003.gpkg",
+      "size_bytes": 110592,
+      "sha256": "ba61b54f4f8eb5666186044597b25000efec3bc160ffdd2b7de8c35e1619a85e"
+    },
+    {
+      "path": "phase1c/docker-compose.yml",
+      "size_bytes": 541,
+      "sha256": "160e923f72ccee95905218e155cbf4469d843119e879ffec26fb903c94a7c8f7"
+    },
+    {
+      "path": "phase1c/docs/PHASE1C_IMPLEMENTATION.md",
+      "size_bytes": 3476,
+      "sha256": "0c6669905dbc265585ec70a9fe9c87cbbc72afca27b0955443a13bee7441bd82"
+    },
+    {
+      "path": "phase1c/requirements-phase1c.txt",
+      "size_bytes": 178,
+      "sha256": "96b83f23d202db7b0c4cc0a943c8273ad3fc354323904079a759dc88baeecb67"
+    },
+    {
+      "path": "phase1c/sql/001_schema.sql",
+      "size_bytes": 1938,
+      "sha256": "5aa7ffaf53a5d90ddf29d66a51e15787bb51a13af7837760570d337b8ad9a292"
+    },
+    {
+      "path": "phase1c/src/harmonize_layers.py",
+      "size_bytes": 5676,
+      "sha256": "13cc0035ee198e4740b70e399ec78223418f5c409227844f90e369578c0ef3a7"
+    },
+    {
+      "path": "phase1c/src/load_postgis.py",
+      "size_bytes": 3158,
+      "sha256": "cb62839cd0f76485e69050fd99a2bbee25a5028a7ea5b263edaa21bbd7e21f4b"
+    },
+    {
+      "path": "phase1c/src/sedona_overlay.py",
+      "size_bytes": 1733,
+      "sha256": "10d150be7123f290f0055edade339403024d68c7ed013f2ed3f57b5de3d149b5"
+    },
+    {
+      "path": "phase1c/src/validate_manifest.py",
+      "size_bytes": 1343,
+      "sha256": "f2d8de92990a6797899e867f997f6da7af9f0f5334e7272595e2c969896facdd"
+    },
+    {
+      "path": "phase1c/tests/test_phase1c.py",
+      "size_bytes": 1038,
+      "sha256": "6802852d7105acee071a46722cc8af3842be438f310b6f4bbc973987b703be04"
+    },
+    {
+      "path": "phase1d/README.md",
+      "size_bytes": 5146,
+      "sha256": "df3f02825260bab5c92b001742c4ca685c131ced188cd4d78897d17861a07b4d"
+    },
+    {
+      "path": "phase1d/config/arcgis_sources.json",
+      "size_bytes": 1650,
+      "sha256": "271f2241de083473c142d2b52f9e917b321afb33a44e083e92e87a734ce64445"
+    },
+    {
+      "path": "phase1d/config/human_signoff_TEMPLATE.csv",
+      "size_bytes": 278,
+      "sha256": "e406a08f98c92c02913331a705ef98e66e3b33968c64ad05f01ebbb57db6e85c"
+    },
+    {
+      "path": "phase1d/config/release_policy.json",
+      "size_bytes": 807,
+      "sha256": "4a8f434a64ecee9e9d5e63febb538a41d07b870d47496f4246b88c5f3e167a0b"
+    },
+    {
+      "path": "phase1d/data/reports/PHASE1D_COMPLETION_REPORT.md",
+      "size_bytes": 2155,
+      "sha256": "0797c9b533f73072d0c2f984d107691696b5f435ce3987ad2a1d6931e45db306"
+    },
+    {
+      "path": "phase1d/data/reports/arcgis_acquisition_report.json",
+      "size_bytes": 3474,
+      "sha256": "0d25460a2d99d43dd27d2858f422f459e7db09895c0034bae3eac41c8683ae48"
+    },
+    {
+      "path": "phase1d/data/reports/phase1d_build_validation.txt",
+      "size_bytes": 162,
+      "sha256": "1a4e4d132db78d4d47dab75526dffb9e70de4769ddd23a044ae129cff423083d"
+    },
+    {
+      "path": "phase1d/data/reports/phase1d_release_manifest.json",
+      "size_bytes": 11233,
+      "sha256": "96b9816d34531de3f27f5ff442372900e2ba000124a54c361f09604e2cfcd40a"
+    },
+    {
+      "path": "phase1d/docs/PHASE1D_EXECUTION_AND_GOVERNANCE.md",
+      "size_bytes": 4332,
+      "sha256": "c277b362b77e553548b050964764a4b043b865b38981b532f7783ca20c53e51c"
+    },
+    {
+      "path": "phase1d/requirements-phase1d.txt",
+      "size_bytes": 191,
+      "sha256": "b7f1f106a8c0b3c4bea2bd46ce24fec06dd0503b00b54bdf261e32408bbdf0a8"
+    },
+    {
+      "path": "phase1d/sql/002_phase1d_release.sql",
+      "size_bytes": 1270,
+      "sha256": "5d448b3e751fdd154f1ef7fbae2ec6e6dabcca24f39b3491bad9b80782107b4b"
+    },
+    {
+      "path": "phase1d/src/build_release_manifest.py",
+      "size_bytes": 1279,
+      "sha256": "6ce9b20ccd78aaed0338c877696dc9556dc9ef0a45c4becca25b7dbe8e2cdb87"
+    },
+    {
+      "path": "phase1d/src/download_arcgis_layers.py",
+      "size_bytes": 4596,
+      "sha256": "76acbabf5b0acd620915a92242147a04ea4cee147954da53d3bf54bfa50782dd"
+    },
+    {
+      "path": "phase1d/src/qa_boundary_release.py",
+      "size_bytes": 2601,
+      "sha256": "7a04daefb31b6bd1ac81c00cfab765839cdcf19e60c41daea30a9ccdd247ed0c"
+    },
+    {
+      "path": "phase1d/src/reconcile_village_schedules.py",
+      "size_bytes": 7071,
+      "sha256": "51b1775797d639d2e7fd034f1516aecf91e4c068c59829cf9d89931c7bd3c20b"
+    },
+    {
+      "path": "phase1d/src/sedona_release_qa.py",
+      "size_bytes": 1292,
+      "sha256": "fb9c63939d8c0ac196a91820060d17f67c7cab40e4bdf0eb73a1a634bb1124e1"
+    },
+    {
+      "path": "phase1d/src/validate_signoff.py",
+      "size_bytes": 1721,
+      "sha256": "5a48090f6d67777ab56d616283a97e149957125dd0a42e0e36933883e547da4c"
+    },
+    {
+      "path": "phase1d/tests/test_phase1d.py",
+      "size_bytes": 2270,
+      "sha256": "0b023e30a69eeee6a257090ebe8495286888cf97894444f972ba6059febd2e91"
+    },
+    {
+      "path": "phase1e/README.md",
+      "size_bytes": 4347,
+      "sha256": "a0a20a390cba6b376b0f96117eab89a71e55f1d11086149695077aecb056e191"
+    },
+    {
+      "path": "phase1e/config/analysis_indicators.csv",
+      "size_bytes": 1546,
+      "sha256": "0424a4c3062802e55fa3e0dc284584557da81bcd35b0f73148828e88980a6d91"
+    },
+    {
+      "path": "phase1e/config/raster_manifest.csv",
+      "size_bytes": 16759,
+      "sha256": "43c132137d2d0167f2fbc32c3980974200f9ec55068e8578572a8d18a8bb41be"
+    },
+    {
+      "path": "phase1e/config/raster_manifest_TEMPLATE.csv",
+      "size_bytes": 2056,
+      "sha256": "adf693d25e80ceea9337be0a56cde0cad5576367cc9241da30700a2cf9586be8"
+    },
+    {
+      "path": "phase1e/data/reports/PHASE1E_COMPLETION_REPORT.md",
+      "size_bytes": 2312,
+      "sha256": "60f03e0b5e24842258c3fc331c27d68a61ac484f043b1f74920b0fb694894d5d"
+    },
+    {
+      "path": "phase1e/data/reports/PHASE1E_EXECUTION_STATUS_2026-12-10.md",
+      "size_bytes": 6684,
+      "sha256": "d9663891ffecdbf123b55f5464a9134606b593ec1d73e5f7eac1e4acd0c36f2f"
+    },
+    {
+      "path": "phase1e/data/reports/earth_engine_execution_status.json",
+      "size_bytes": 453,
+      "sha256": "568da710d3744001bc9d36df42867d948f2fadeaf34c2fbe303610061172b8ef"
+    },
+    {
+      "path": "phase1e/data/reports/hmda_signoff_attempt.txt",
+      "size_bytes": 1285,
+      "sha256": "8b1973442ab9b1d440a685c897712ce435313abb552141154a34a9e854bfe56a"
+    },
+    {
+      "path": "phase1e/data/reports/hmr_signoff_attempt.txt",
+      "size_bytes": 1285,
+      "sha256": "8b1973442ab9b1d440a685c897712ce435313abb552141154a34a9e854bfe56a"
+    },
+    {
+      "path": "phase1e/data/reports/input_validation_attempt.json",
+      "size_bytes": 4648,
+      "sha256": "eea1df77b7b9e877d96a289cbb7971ee32b6ae702828ecdd9d53ff5d084d06c6"
+    },
+    {
+      "path": "phase1e/data/reports/input_validation_attempt.txt",
+      "size_bytes": 4649,
+      "sha256": "91c8230ce32ec3e89d930372bd16b4edfb71a528363217723f42a0d4f0b416ef"
+    },
+    {
+      "path": "phase1e/data/reports/phase1e_build_validation.txt",
+      "size_bytes": 248,
+      "sha256": "3518558d2d201407f2dfb71e98051c4955e687c4325d2aec0f2e8563203d1726"
+    },
+    {
+      "path": "phase1e/data/reports/phase1e_execution_summary.json",
+      "size_bytes": 589,
+      "sha256": "2c632502b1c76824c215ae33cd4e307a421eb806dc80f1dbb69751ebc405a9e4"
+    },
+    {
+      "path": "phase1e/data/reports/phase1e_source_register.csv",
+      "size_bytes": 1507,
+      "sha256": "ed53046b28421812dd21efe391cf4f8af977ad8a144d70aee789f201f2e4c8bf"
+    },
+    {
+      "path": "phase1e/data/reports/phase1e_validation_results.json",
+      "size_bytes": 279,
+      "sha256": "ee2b1769944351f90edb3acd795d7885297407a8b59d64b53f389a646d6edec7"
+    },
+    {
+      "path": "phase1e/data/reports/pipeline_blocked_attempt.txt",
+      "size_bytes": 126,
+      "sha256": "37db31e969e1b84322be0b5c8897b96df0f91050139f677e5acc9de5937392a0"
+    },
+    {
+      "path": "phase1e/data/reports/pipeline_blocked_exit_code.txt",
+      "size_bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "phase1e/data/reports/raster_integrity_report.json",
+      "size_bytes": 3830,
+      "sha256": "173758cc44daa6c9bf78d1877780f188031d76a0bc40f1214e6fe47ba812fd86"
+    },
+    {
+      "path": "phase1e/docs/PHASE1E_METHODS_AND_GOVERNANCE.md",
+      "size_bytes": 4523,
+      "sha256": "6cdbbe7dfe849e0042b7ccaacd964fd6aec25dbec7fdbf4072dad26f89454139"
+    },
+    {
+      "path": "phase1e/gee/README.md",
+      "size_bytes": 2478,
+      "sha256": "35084f674dc5c801c41a80aca6d4ec32993d1d863174ccc75ba6d865fd9b924f"
+    },
+    {
+      "path": "phase1e/gee/export_dynamic_world.js",
+      "size_bytes": 3569,
+      "sha256": "ec588a3dea74501194d950412c23d62feb807fb37e66a2b66c80e3e1d484c78e"
+    },
+    {
+      "path": "phase1e/gee/export_ghsl_baseline.js",
+      "size_bytes": 2928,
+      "sha256": "b9a29be91211eddd5d5e6152ce6859458dae13d09f13f3b80f022abf80d50b91"
+    },
+    {
+      "path": "phase1e/gee/export_landsat_composites.js",
+      "size_bytes": 4542,
+      "sha256": "2e123064610beca17c3bfb1a44ea2c0b2373caadfa2562fc7348574eb5c7044c"
+    },
+    {
+      "path": "phase1e/requirements-phase1e.txt",
+      "size_bytes": 91,
+      "sha256": "e95ecd9d5aeec5c99fd78063c2e837e76643fe4a53fe1c0b9d54e5ee7e95664b"
+    },
+    {
+      "path": "phase1e/sql/003_phase1e_results.sql",
+      "size_bytes": 921,
+      "sha256": "0e4cd3fa83a86bc8cc954615fcc32f8f2b581021f29fe7e76ebe8ab44186d88a"
+    },
+    {
+      "path": "phase1e/src/compute_builtup_sensitivity.py",
+      "size_bytes": 3123,
+      "sha256": "90bd1a0a8a6b22f8d62d96b8d276c0b03a1df4337c1861cf130a9a85bb28e3db"
+    },
+    {
+      "path": "phase1e/src/compute_landcover_zonal.py",
+      "size_bytes": 4745,
+      "sha256": "fccd9467cdc26a28bd2acce89964fa5576442eed3183e0887a45d34769daafe4"
+    },
+    {
+      "path": "phase1e/src/compute_zonal_baseline.py",
+      "size_bytes": 6741,
+      "sha256": "ac629a2f20bc36c690214f3f470936a6d5a5db43d41c36bf9b624505487220fa"
+    },
+    {
+      "path": "phase1e/src/populate_raster_manifest.py",
+      "size_bytes": 3842,
+      "sha256": "4eb8663b5228763b83b46aaa29ccc4efcd4afe6a8f95fdaddcaa38bd8cf8cb95"
+    },
+    {
+      "path": "phase1e/src/render_epoch_maps.py",
+      "size_bytes": 2086,
+      "sha256": "9fecf26d9207158fce5e0f5db2086e1d111144197117e63a178e39c60767174f"
+    },
+    {
+      "path": "phase1e/src/run_analysis_pipeline.py",
+      "size_bytes": 2605,
+      "sha256": "83cc907f87f62da3a72c821b5f1030249369d2baed3d79ad55ebeca216f3758a"
+    },
+    {
+      "path": "phase1e/src/validate_inputs.py",
+      "size_bytes": 5024,
+      "sha256": "230d10f43d903a42047db22d8db44657ef05de04235f8bc91aa71fcb4631a9e9"
+    },
+    {
+      "path": "phase1e/src/verify_raster_manifest.py",
+      "size_bytes": 2632,
+      "sha256": "7b16f4f9a20455f93be7c01e08cc40d60a02d5d472cead37acc5c41b97ee00c2"
+    },
+    {
+      "path": "phase1e/tests/test_phase1e.py",
+      "size_bytes": 2269,
+      "sha256": "681e26c777751fb92e6bd36308552f351e7e58d0d22d92a8372cffc946b03453"
+    },
+    {
+      "path": "phase1e/tests/test_phase1e_execution.py",
+      "size_bytes": 3324,
+      "sha256": "03d3ba3d1ef99856bf12fe2d71daaedf28131efa2b884e097d2bbb02fec4cf2a"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 81,
+      "sha256": "3e6cacd7cae2d6c6bb5f02ee290d1ee71181fbbb90f658ae69a02b00a2c53b79"
+    },
+    {
+      "path": "src/acquire.py",
+      "size_bytes": 5713,
+      "sha256": "53a20c478b4e9993912e3d0af1c787df5fc3ca8e5634520c989bca95e6a1da3e"
+    },
+    {
+      "path": "src/audit_catalog.py",
+      "size_bytes": 694,
+      "sha256": "228fb9fb8cf9ce9b46683fcd760132c44e1aa56d1cd54efa670c235ee7ff78d6"
+    },
+    {
+      "path": "src/overture_bbox_extract.sql",
+      "size_bytes": 946,
+      "sha256": "ffafcea7e132a0bbef273e66b07aaf730568574bbc178456088686ccfd1d0fd6"
+    },
+    {
+      "path": "tests/test_catalog.py",
+      "size_bytes": 724,
+      "sha256": "554a3a6618ed8a21423e3587438e2c1f31248d29203b4f215ee41794c9ab6c30"
+    }
+  ],
+  "boundary_certification": "NOT_ASSERTED; see separate Gazette reconciliation and human sign-off records"
+}

@@ -1,0 +1,9 @@
+{
+  "exchange_crs": "EPSG:4326",
+  "analysis_crs": "EPSG:32644",
+  "legal_frames": {
+    "hmda2008": {"legal_reference": "G.O.Ms.No.570 dated 2008-08-25", "required_schedule": "phase1d/config/hmda_2008_village_schedule.csv", "certification_requires_human_signoff": true},
+    "hmr2025": {"legal_reference": "G.O.Ms.No.68 dated 2025-03-12, Notification-II; Notification-I exclusions reviewed separately", "required_schedule": "phase1d/config/hmr_2025_village_schedule.csv", "certification_requires_human_signoff": true}
+  },
+  "rules": ["No incomplete Gazette schedule", "Prefer official village codes", "No duplicate administrative keys", "No null/empty/invalid geometry", "No silent geometry repair", "No cross-vintage area comparison without boundary harmonisation", "No automated legal certification"]
+}
